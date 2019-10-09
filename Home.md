@@ -7,7 +7,7 @@ _Return to [homepage](http://epicmode.co/index.html)_
 
 ***
 
-## <span>EpicMode: Experience radical design in Virtual Reality</span>
+## <span>EpicMode: Radical design in Virtual Reality</span>
 [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://vimeo.com/243760949?autoplay=1 "EpicMode Demo")
 
 ***
