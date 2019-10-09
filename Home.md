@@ -2,7 +2,7 @@
 # EpicMode Wiki     
 _Return to [homepage](http://epicmode.co/index.html)_
 
-## <span>How It Works:</span>
+## <span>EpicMode: Our Vision</span>
 [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/HowItWorks.png)](https://vimeo.com/243359515?autoplay=1 "EpicMode Vision")
 
 ***
