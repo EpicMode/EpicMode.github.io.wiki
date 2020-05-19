@@ -4,10 +4,10 @@ Digital reusable remixable patterns reduce product development lead times and en
 _Return to [homepage](http://epicmode.co/index.html)_
 
 ### <span>Our Vision, Create the Fashion Digital Thread from design to production</span>
-#### One design file creates all sizes in all markets, including digital fashion.
-#### Design files are reusable and remixable, shortens product design time.
-#### We increase creativity while saving you time and money.
-##### Bonus: EpicMode preserves master patternmaker techniques and removes ethnic biases in standard sizes</span>
+One design file creates all sizes in all markets, including digital fashion.
+Design files are reusable and remixable, shortens product design time.
+We increase creativity while saving you time and money.
+_Bonus: EpicMode preserves master patternmaker techniques and removes ethnic biases in standard sizes_
 [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/HowItWorks.png)](https://vimeo.com/243359515?autoplay=1 "EpicMode Vision")
 
 ***
