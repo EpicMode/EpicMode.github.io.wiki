@@ -2,23 +2,26 @@
 # EpicMode Wiki 
 _Return to [homepage](http://epicmode.co/index.html)_
 
-### <span>Our Vision: Connect design to production with a single digital thread.</span>
-* Increase creativity while saving time and money.   
-* Create all sizes in all markets including digital fashion from one design file.  
-* Reuse and remix designs to shorten product design lead time.  
-[![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/HowItWorks.png)](https://vimeo.com/243359515?autoplay=1 "EpicMode Vision")
+* Increase creativity while saving time and money   
+* Create all sizes in all markets including digital fashion from one design file  
+* Reuse and remix designs to shorten product design lead time
+* Convert your current patterns with no training required with our AI app
+* Design with remote teams and give customers a unique shopping experience with our Mixed Reality app
+* Expand your markets to include digital fashion, made-to-measure, plus-size, boutique size, on-demand, and sustainable fashion
+
+### EpicDesign: Create a single digital thread from design to production with our patternmaking software
+Create the design once then generate multiple types of products
+ [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/HowItWorks.png)](https://vimeo.com/243359515?autoplay=1 "EpicDesign Vision")
 
 ***
-### <span>Convert existing patterns to EpicMode with our AI service
-#### Convert your fashion business overnight and achieve higher profits
+### EpicConvert: Easily convert existing patterns with our AI conversion app
 
 
 
-### <span>Next step: Break traditional design boundaries with digital draping in Mixed Reality</span>
-#### No mouse or keyboard needed in this fun, sophisticated, and creative design experience.
-#### Designers can collaborate remotely, conduct A/B testing, generate costs, import custom textures, etc.
-#### Customers can view garments on their custom-fit avatar, select options, order from within the app.
-[![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://vimeo.com/243760949?autoplay=1 "EpicMode Demo")
+
+### EpicMode: Expand design possibilities with digital draping in Mixed Reality
+No mouse or keyboard needed in our fun, sophisticated, and creative experience for designers and consumers.
+[![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://vimeo.com/243760949?autoplay=1 "EpicMode Digital Draping")
 
 ***
 ## <span>Epicmode: Fashion Tech Berlin 2017 promotion sticker</span>
