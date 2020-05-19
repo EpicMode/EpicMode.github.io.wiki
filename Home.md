@@ -3,9 +3,9 @@
 _Return to [homepage](http://epicmode.co/index.html)_
 
 ### <span>Our Vision: Connect design to production with a single digital thread.</span>
-Increase creativity while saving time and money. 
-Create all sizes in all markets, including digital fashion, from one design file.
-Reuse and remix designs to shorten product design lead time.
+* Increase creativity while saving time and money.   
+* Create all sizes in all markets including digital fashion from one design file.  
+* Reuse and remix designs to shorten product design lead time.  
 [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/HowItWorks.png)](https://vimeo.com/243359515?autoplay=1 "EpicMode Vision")
 
 ***
