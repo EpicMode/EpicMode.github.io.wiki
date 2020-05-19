@@ -1,6 +1,5 @@
 
 # EpicMode Wiki 
-Digital reusable remixable patterns reduce product development lead times and enable **#ondemandfashion #sustainablefashion and #digitalfashion**   
 _Return to [homepage](http://epicmode.co/index.html)_
 
 ### <span>Our Vision: Connect design to production with a single digital thread.</span>
