@@ -14,8 +14,8 @@ Create the design once then generate multiple types of products
  [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/HowItWorks.png)](https://vimeo.com/243359515?autoplay=1 "EpicDesign Vision")
 
 ***
-### EpicConvert: Easily convert existing patterns with our [AI pattern conversion app](https://github.com/EpicMode/EpicMode.github.io/blob/master/EpicConvert_website_2.png)](https://seamly.github.io/)
-Upload your standard pattern, download it as a digital custom-fit pattern!
+### EpicConvert: Easily convert existing patterns with our AI conversion app
+![Upload your standard pattern, download it as a digital custom-fit pattern!](https://github.com/EpicMode/EpicMode.github.io/blob/master/EpicConvert_website_2.png)
 
 ### EpicMode: Expand design possibilities with digital draping in Mixed Reality
 No mouse or keyboard needed in our fun, sophisticated, and creative experience for designers and consumers.
