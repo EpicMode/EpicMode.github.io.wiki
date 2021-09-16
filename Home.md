@@ -22,8 +22,8 @@ No mouse or keyboard needed in our fun, sophisticated, and creative experience f
 [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://vimeo.com/243760949?autoplay=1 "EpicMode Digital Draping")
 
 ***
-## <span>Epicmode: Fashion Tech Berlin 2017 promotion sticker</span>
-![Fashion Tech Berlin 2017 promotion sticker](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/epicmode_sticker.png)  
+## <span>Epicmode: Fashion Tech Berlin promotion sticker</span>
+![Fashion Tech Berlin promotion sticker](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/epicmode_sticker.png)  
 
 ***
 
