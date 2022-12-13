@@ -11,7 +11,7 @@ _Return to [homepage](http://epicmode.co/index.html)_
 
 ### EpicMode: Expand design possibilities with digital prototyping in Mixed Reality
 No mouse or keyboard needed in our fun, sophisticated, and creative experience for designers and consumers.
-[![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://vimeo.com/753713258?autoplay=1 "EpicMode Prototyping")
+[![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://vimeo.com/753713258?autoplay=1 "EpicMode Prototyping")   
 <img src="https://vimeo.com/753713258" width="48">
 
 ***
