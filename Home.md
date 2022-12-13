@@ -13,7 +13,7 @@ _Return to [homepage](http://epicmode.co/index.html)_
 ### Expand design possibilities with digital prototyping in Mixed Reality
 [![No mouse or keyboard needed in our fun, sophisticated, and creative experience for designers and consumers.](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://github.com/EpicMode/EpicMode.github.io/blob/master/videos/seamlymode(720p).mp4)   
 ***
-### Easily convert existing industry patterns to custom-fit patterns with our AI conversion app.
+### Convert existing industry patterns to custom-fit patterns with our AI conversion app.
 [![Upload your standard pattern, download it as a digital custom-fit pattern!](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicConvert_website_2.png)](http://seamly-app.eastus.cloudapp.azure.com/)
 
 ***
