@@ -10,7 +10,7 @@ _Return to [homepage](http://epicmode.co/index.html)_
 * Expand your markets to include digital fashion, made-to-measure, plus-size, boutique size, on-demand, and sustainable fashion
 
 ### EpicMode: Expand design possibilities with digital prototyping in Mixed Reality
-[![No mouse or keyboard needed in our fun, sophisticated, and creative experience for designers and consumers.](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png){:width="250px"}](https://vimeo.com/753713258?autoplay=1 "EpicMode Prototyping")   
+[![No mouse or keyboard needed in our fun, sophisticated, and creative experience for designers and consumers.](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://vimeo.com/753713258?autoplay=1 "EpicMode Prototyping"){:width="250px"}   
 ***
 ### EpicConvert: Easily convert existing patterns with our AI conversion app
 [![Upload your standard pattern, download it as a digital custom-fit pattern!](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicConvert_website_2.png){:width="250px"}](http://seamly-app.eastus.cloudapp.azure.com/)
