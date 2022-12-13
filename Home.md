@@ -15,6 +15,7 @@ No mouse or keyboard needed in our fun, sophisticated, and creative experience f
 
 ***
 ### EpicConvert: Easily convert existing patterns with our AI conversion app
+[![EpicConvert](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicConvert_website_2.png)
 [![Upload your standard pattern, download it as a digital custom-fit pattern!](https://github.com/EpicMode/EpicMode.github.io/blob/master/EpicConvert_website_mockup_1.png)](http://seamly-app.eastus.cloudapp.azure.com/)
 
 ***
