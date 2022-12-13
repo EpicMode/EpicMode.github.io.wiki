@@ -14,6 +14,11 @@ No mouse or keyboard needed in our fun, sophisticated, and creative experience f
 [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://vimeo.com/753713258?autoplay=1 "EpicMode Prototyping")
 
 ***
+### EpicConvert: Easily convert existing patterns with our AI conversion app
+[![Upload your standard pattern, download it as a digital custom-fit pattern!](https://github.com/EpicMode/EpicMode.github.io/blob/master/EpicConvert_website_mockup_1.png)](http://seamly-app.eastus.cloudapp.azure.com/)
+
+***
+***
 ## <span>Epicmode: Fashion Tech Berlin promotion sticker</span>
 ![Fashion Tech Berlin promotion sticker](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/epicmode_sticker.png)  
 
@@ -21,13 +26,6 @@ No mouse or keyboard needed in our fun, sophisticated, and creative experience f
 Create the design once then generate multiple types of products, open in 3D with EpicMode to check your work in 3D and continue the creative process!
  [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/HowItWorks.png)](https://vimeo.com/780827959?autoplay=1 "EpicMode Vision")
 
-***
-### EpicConvert: Easily convert existing patterns with our AI conversion app
-[![Upload your standard pattern, download it as a digital custom-fit pattern!](https://github.com/EpicMode/EpicMode.github.io/blob/master/EpicConvert_website_mockup_1.png)](http://seamly-app.eastus.cloudapp.azure.com/)
-
-
-
-***
 
 * More to come...  
 
