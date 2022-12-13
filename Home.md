@@ -9,7 +9,7 @@ _Return to [homepage](http://epicmode.co/index.html)_
 * Design with remote teams and give customers a unique shopping experience with our Mixed Reality app
 * Expand your markets to include digital fashion, made-to-measure, plus-size, boutique size, on-demand, and sustainable fashion
 * More to come...  
-
+***
 ### EpicMode: Expand design possibilities with digital prototyping in Mixed Reality
 [![No mouse or keyboard needed in our fun, sophisticated, and creative experience for designers and consumers.](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicModeVR.png)](https://vimeo.com/753713258?autoplay=1 "EpicMode Prototyping")   
 ***
