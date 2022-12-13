@@ -15,15 +15,11 @@ No mouse or keyboard needed in our fun, sophisticated, and creative experience f
 
 ***
 ### EpicConvert: Easily convert existing patterns with our AI conversion app
-[![EpicConvert](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicConvert_website_2.png)
-[![Upload your standard pattern, download it as a digital custom-fit pattern!](https://github.com/EpicMode/EpicMode.github.io/blob/master/EpicConvert_website_mockup_1.png)](http://seamly-app.eastus.cloudapp.azure.com/)
+[![EpicConvert](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicConvert_website_2.png)]
+[![Upload your standard pattern, download it as a digital custom-fit pattern!](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicConvert_website_mockup_1.png)](http://seamly-app.eastus.cloudapp.azure.com/)
 
 ***
-***
-## <span>Epicmode: Fashion Tech Berlin promotion sticker</span>
-![Fashion Tech Berlin promotion sticker](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/epicmode_sticker.png)  
-
-### EpicDesign: Create a single digital thread from design to production with our patternmaking software (currently Seamly2D, https://seamly.net)
+### EpicDesign: Create a single digital thread from design to production with our patternmaking software. Download the beta from[!Seamly2D](https://seamly.net)
 Create the design once then generate multiple types of products, open in 3D with EpicMode to check your work in 3D and continue the creative process!
  [![EpicMode](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/HowItWorks.png)](https://vimeo.com/780827959?autoplay=1 "EpicMode Vision")
 
