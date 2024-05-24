@@ -17,7 +17,7 @@ _Return to [homepage](http://epicmode.co/index.html)_
 [![Upload your standard pattern, download it as a digital custom-fit pattern!](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/EpicConvert_website_2.png)](http://seamly-app.eastus.cloudapp.azure.com/)
 
 ***
-### Experience the single digital thread from design to production with our patternmaking software. Download the beta from [Seamly.net.](https://seamly.net)  
+### Experience the single digital thread from design to production with our patternmaking software. Download the beta from [Seamly.io.](https://seamly.io)  
 [![Create the design once then generate multiple types of products, open in 3D with EpicMode to check your work in 3D and continue the creative process!](https://github.com/EpicMode/EpicMode.github.io/blob/master/images/HowItWorks.png)](https://github.com/EpicMode/EpicMode.github.io/blob/master/videos/EpicMode_HowItworks.mp4))
 
 
